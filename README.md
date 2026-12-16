@@ -1,83 +1,150 @@
-# Image Classification with CNN using PyTorch (CIFAR-10)
+# 🧠 NeuroVision AI
+### Image Classification using Convolutional Neural Networks (CNN)
 
-## About the Project
-This project implements a Convolutional Neural Network (CNN) using PyTorch to classify images from the CIFAR-10 dataset into 10 different categories.
+NeuroVision AI is a deep learning project that classifies images into 10 different categories using a Convolutional Neural Network (CNN) built with **PyTorch**.
 
-It is a beginner-friendly deep learning project developed to understand image classification, CNN architecture, model training, and evaluation.
+It also features a modern, interactive web dashboard developed using **Streamlit**, where users can upload images and view predictions, confidence scores and probability analysis.
 
-## Dataset
-- **Dataset:** CIFAR-10
-- **Training Images:** 50,000
-- **Testing Images:** 10,000
-- **Image Size:** 32 × 32 pixels
-- **Classes:** Airplane, Automobile, Bird, Cat, Deer, Dog, Frog, Horse, Ship, Truck.
+---
 
-## Technologies Used
-- Python
-- PyTorch
-- Torchvision
-- Matplotlib
+## ✨ Features
 
-## CNN Architecture
-The model consists of:
-- 3 Convolutional Layers
-- ReLU Activation
-- Max Pooling Layers
-- 2 Fully Connected Layers
-- Softmax probabilities for prediction during evaluation
+- 📤 Upload images in JPG, JPEG and PNG formats.
+- 🧠 CNN-based image classification.
+- 🎯 Predicted class and confidence score.
+- 📊 Probability chart for all 10 categories.
+- 🏆 Top 3 predicted classes.
+- 🌙 Modern dark-themed AI dashboard.
 
-## Model Performance
-- **Training Epochs:** 5
-- **Optimizer:** Adam
-- **Learning Rate:** 0.001
-- **Loss Function:** CrossEntropyLoss
-- **Test Accuracy:** 73.67%
+## 🖥️ Dashboard Preview
 
-## Project Structure
-```text
-Image_CNN/
-├── model.py
-├── dataset.py
-├── visualize.py
-├── train.py
-├── test_model.py
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
+The application provides an interactive dashboard where users can upload an image, analyze it and view the model's predictions.
 
-## How to Run
+## 🧰 Technologies Used
 
-1. Clone this repository:
+<table>
+  <tr><th>Technology</th><th>Purpose</th></tr>
+  <tr><td>Python</td><td>Programming language</td></tr>
+  <tr><td>PyTorch</td><td>Deep learning framework</td></tr>
+  <tr><td>Torchvision</td><td>Dataset and image processing</td></tr>
+  <tr><td>Streamlit</td><td>Interactive web dashboard</td></tr>
+  <tr><td>Pandas</td><td>Probability data handling</td></tr>
+  <tr><td>Matplotlib</td><td>Data visualization</td></tr>
+  <tr><td>Pillow</td><td>Image processing</td></tr>
+</table>
+## 📚 Dataset – CIFAR-10
+
+The project uses the CIFAR-10 dataset.
+
+- **Training images:** 50,000
+- **Testing images:** 10,000
+- **Image dimensions:** 32 × 32 pixels
+- **Number of classes:** 10
+
+### Categories
+
+Airplane, Automobile, Bird, Cat, Deer, Dog, Frog, Horse, Ship and Truck.
+
+## 🏗️ CNN Architecture
+
+The CNN model consists of:
+
+1. Three convolutional layers.
+2. ReLU activation functions.
+3. Max pooling layers.
+4. Fully connected layers.
+5. Ten output classes.
+
+## 📈 Model Performance
+
+<table>
+  <tr><th>Metric</th><th>Result</th></tr>
+  <tr><td>Training Epochs</td><td>5</td></tr>
+  <tr><td>Test Accuracy</td><td><b>73.67%</b></td></tr>
+  <tr><td>Optimizer</td><td>Adam</td></tr>
+  <tr><td>Learning Rate</td><td>0.001</td></tr>
+  <tr><td>Loss Function</td><td>CrossEntropyLoss</td></tr>
+</table>
+
+*Test accuracy was measured on the CIFAR-10 test dataset.*
+
+## 🚀 Installation and Setup
+
+### 1. Clone the repository
+
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/khanalmas2307-codes/Image-Classification-CNN.git
 ```
 
-2. Install dependencies:
+### 2. Navigate to the project folder
+
+```bash
+cd Image-Classification-CNN
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate the environment (Windows)
+
+```bash
+.venv\Scripts\activate
+```
+
+### 5. Install dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Download the CIFAR-10 dataset:
+### 6. Run the application
+
 ```bash
-python dataset.py
+python -m streamlit run app.py
 ```
 
-4. Train the model:
-```bash
-python train.py
+The dashboard will open in your browser.
+
+## 📁 Project Structure
+
+```text
+Image-Classification-CNN/
+│
+├── app.py              # Streamlit dashboard
+├── model.py            # CNN architecture
+├── dataset.py          # CIFAR-10 dataset loading
+├── visualize.py        # Dataset visualization
+├── train.py            # Model training
+├── test_model.py       # Model evaluation
+├── cnn_model.pth       # Trained model weights
+├── requirements.txt    # Project dependencies
+├── README.md           # Project documentation
+└── .gitignore          # Git ignored files
 ```
 
-5. Test the model:
-```bash
-python test_model.py
-```
+## 🎓 Learning Outcomes
 
-## Learning Outcomes
-- Understanding CNN architecture.
-- Working with image datasets using PyTorch.
-- Training a deep learning model.
-- Evaluating classification accuracy.
+Through this project, I explored:
 
-## Author
-Developed as a learning project by a second-year Computer Science student.
+- Fundamentals of Convolutional Neural Networks.
+- Image classification using deep learning.
+- Model training and evaluation with PyTorch.
+- Image preprocessing using Torchvision.
+- Building interactive applications using Streamlit.
+- Integrating a trained deep learning model into a web interface.
+
+## 🔮 Future Improvements
+
+- Improve model accuracy through hyperparameter tuning.
+- Experiment with data augmentation.
+- Deploy the dashboard online.
+- Explore more advanced CNN architectures.
+
+## 👨‍💻 Author
+
+Developed as a second-year Computer Science Engineering project.
+
+**If you find this project interesting, don't forget to give it a ⭐!**
